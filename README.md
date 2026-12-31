@@ -1,5 +1,10 @@
 # autoqueue — DSH 任务队列与调度中心
 
+> ⚠️ **This package is deprecated / archived.**
+> DSH now supports scheduling natively via `@deepseek-ai/dsh-schedule`.
+> No further updates — the repository is archived and read-only.
+> 本插件已停止维护，npm 包已标记 deprecated，仓库已归档。
+
 在 DSH 中管理任务、调度和批量自动化执行。支持看板操作、HTTP API、AI 工具调用和文件丢入等多种创建方式；引擎自动处理派发、反阻塞、重试、结算与归档。
 
 **核心设计**：调度器（Scheduler）与任务（Task）分离。
